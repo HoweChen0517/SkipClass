@@ -1,0 +1,19 @@
+[project]
+name = "skipclass"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ffmpeg>=1.4",
+    "libsndfile>=0.0.0",
+    "numpy>=2.4.1",
+    "packaging>=26.0",
+    "pandas>=3.0.0",
+    "pymupdf>=1.26.7",
+    "sentence-transformers>=5.2.2",
+    "soundfile>=0.13.1",
+    "torchaudio>=2.10.0",
+    "torchcodec>=0.10.0",
+    "transformers>=5.0.0",
+]
